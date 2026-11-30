@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 dependencies = [
     "Pillow",
     "aiofiles",
-    "amplify-storage-utils @ git+https://github.com/WHOIGit/amplify-storage-utils.git@v1.7.0",
+    "amplify-storage-utils @ git+https://github.com/WHOIGit/amplify-storage-utils.git@v1.8.0",
 ]
 
 [project.scripts]
@@ -19,7 +19,7 @@ ifcbkit-qc = "ifcbkit.qc.cli:main"
 
 [project.optional-dependencies]
 hdf5 = ["h5py"]
-s3 = ["amplify-storage-utils[s3] @ git+https://github.com/WHOIGit/amplify-storage-utils.git@v1.7.0"]
+s3 = ["amplify-storage-utils[s3] @ git+https://github.com/WHOIGit/amplify-storage-utils.git@v1.8.0"]
 dev = ["pytest", "pytest-asyncio"]
 
 [tool.setuptools.packages.find]
